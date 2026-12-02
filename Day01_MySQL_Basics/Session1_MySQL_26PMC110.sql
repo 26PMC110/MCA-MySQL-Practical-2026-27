@@ -4,7 +4,9 @@
 Course  : MCA - MySQL Practical
 Session : 1
 Topic   : Library Database Creation
-Author  : Alen Jacob
+Author  : Alen 
+Date      : 02-12-2026
+
 --------------------------------------------------
 */
 
